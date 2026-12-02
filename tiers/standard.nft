@@ -1,3 +1,38 @@
-define propolis_standard = {
-
+table inet propolis {
+	set propolis_standard_v4 {
+		type ipv4_addr
+	}
+	set propolis_standard_v6 {
+		type ipv6_addr
+	}
+}
+flush set inet propolis propolis_standard_v4
+flush set inet propolis propolis_standard_v6
+add element inet propolis propolis_standard_v4 {
+	2.57.121.25,
+	2.57.121.112,
+	35.206.163.19,
+	35.210.81.205,
+	35.210.136.132,
+	35.210.181.143,
+	37.23.123.22,
+	42.7.195.161,
+	46.151.81.205,
+	77.239.124.61,
+	77.239.124.71,
+	80.94.92.55,
+	81.4.200.74,
+	82.208.113.56,
+	85.87.159.111,
+	85.185.55.33,
+	92.118.39.50,
+	138.97.146.86,
+	139.19.117.129,
+	165.245.160.143,
+	178.175.163.136,
+	185.217.188.132,
+	188.240.59.41,
+	190.174.249.24,
+	193.233.121.255,
+	201.71.31.38
 }
