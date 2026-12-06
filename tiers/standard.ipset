@@ -3,7 +3,6 @@ create propolis_standard_v4-new hash:ip family inet hashsize 4096 maxelem 104857
 flush propolis_standard_v4-new
 add propolis_standard_v4-new 2.57.121.25
 add propolis_standard_v4-new 2.57.121.112
-add propolis_standard_v4-new 2.57.122.209
 add propolis_standard_v4-new 5.226.140.49
 add propolis_standard_v4-new 8.148.13.208
 add propolis_standard_v4-new 14.43.215.175
@@ -63,6 +62,7 @@ add propolis_standard_v4-new 109.160.32.133
 add propolis_standard_v4-new 109.254.131.37
 add propolis_standard_v4-new 110.38.14.140
 add propolis_standard_v4-new 111.26.6.111
+add propolis_standard_v4-new 111.59.112.125
 add propolis_standard_v4-new 111.172.196.204
 add propolis_standard_v4-new 113.80.101.98
 add propolis_standard_v4-new 115.57.195.54
@@ -75,7 +75,6 @@ add propolis_standard_v4-new 124.164.10.250
 add propolis_standard_v4-new 125.47.91.74
 add propolis_standard_v4-new 138.19.85.108
 add propolis_standard_v4-new 149.88.22.165
-add propolis_standard_v4-new 151.238.223.85
 add propolis_standard_v4-new 151.243.11.105
 add propolis_standard_v4-new 151.243.11.171
 add propolis_standard_v4-new 152.32.188.12
@@ -85,7 +84,6 @@ add propolis_standard_v4-new 159.89.231.140
 add propolis_standard_v4-new 159.223.165.205
 add propolis_standard_v4-new 160.30.109.26
 add propolis_standard_v4-new 161.81.183.50
-add propolis_standard_v4-new 167.94.146.53
 add propolis_standard_v4-new 168.121.11.86
 add propolis_standard_v4-new 173.208.192.194
 add propolis_standard_v4-new 176.120.98.35
@@ -100,6 +98,7 @@ add propolis_standard_v4-new 189.232.24.81
 add propolis_standard_v4-new 190.145.231.14
 add propolis_standard_v4-new 191.54.84.15
 add propolis_standard_v4-new 193.46.255.86
+add propolis_standard_v4-new 195.178.110.232
 add propolis_standard_v4-new 199.165.159.9
 add propolis_standard_v4-new 202.1.27.179
 add propolis_standard_v4-new 202.1.27.180
@@ -118,6 +117,7 @@ add propolis_standard_v4-new 220.134.100.207
 add propolis_standard_v4-new 221.120.38.97
 add propolis_standard_v4-new 221.120.41.24
 add propolis_standard_v4-new 221.165.125.140
+add propolis_standard_v4-new 222.103.201.40
 swap propolis_standard_v4-new propolis_standard_v4
 destroy propolis_standard_v4-new
 create propolis_standard_v6 hash:ip family inet6 hashsize 4096 maxelem 1048576
