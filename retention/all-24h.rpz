@@ -1,8 +1,9 @@
 ; Propolis RPZ - all-24h tier
-; Generated: 2026-12-11T04:00:00Z
+; Generated: 2026-12-11T05:00:00Z
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. 2026121104 3600 600 86400 300
+@ IN SOA localhost. hostmaster.localhost. 2026121105 3600 600 86400 300
 @ IN NS localhost.
+32.25.121.57.2.rpz-ip CNAME .
 32.112.121.57.2.rpz-ip CNAME .
 32.113.122.57.2.rpz-ip CNAME .
 32.209.122.57.2.rpz-ip CNAME .
@@ -93,7 +94,6 @@ $TTL 300
 32.218.53.174.107.rpz-ip CNAME .
 32.240.250.174.107.rpz-ip CNAME .
 32.167.242.74.112.rpz-ip CNAME .
-32.9.75.101.112.rpz-ip CNAME .
 32.215.175.123.112.rpz-ip CNAME .
 32.223.44.38.118.rpz-ip CNAME .
 32.111.253.146.121.rpz-ip CNAME .
