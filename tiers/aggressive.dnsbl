@@ -1,12 +1,14 @@
 ; Propolis DNSBL - aggressive tier
-; Generated: 2026-12-20T02:00:00Z
+; Generated: 2026-12-20T03:00:00Z
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. 2026122002 3600 600 86400 300
+@ IN SOA localhost. hostmaster.localhost. 2026122003 3600 600 86400 300
 @ IN NS localhost.
 218.252.26.2 IN A 127.0.0.2
 218.252.26.2 IN TXT "Listed by Propolis (aggressive tier)"
 111.122.57.2 IN A 127.0.0.2
 111.122.57.2 IN TXT "Listed by Propolis (aggressive tier)"
+150.122.57.2 IN A 127.0.0.2
+150.122.57.2 IN TXT "Listed by Propolis (aggressive tier)"
 176.19.52.20 IN A 127.0.0.2
 176.19.52.20 IN TXT "Listed by Propolis (aggressive tier)"
 248.5.34.36 IN A 127.0.0.2
@@ -49,8 +51,6 @@ $TTL 300
 168.124.239.77 IN TXT "Listed by Propolis (aggressive tier)"
 220.124.239.77 IN A 127.0.0.2
 220.124.239.77 IN TXT "Listed by Propolis (aggressive tier)"
-236.124.239.77 IN A 127.0.0.2
-236.124.239.77 IN TXT "Listed by Propolis (aggressive tier)"
 55.92.94.80 IN A 127.0.0.2
 55.92.94.80 IN TXT "Listed by Propolis (aggressive tier)"
 12.40.92.91 IN A 127.0.0.2
@@ -125,8 +125,6 @@ $TTL 300
 234.128.211.169 IN TXT "Listed by Propolis (aggressive tier)"
 98.236.231.170 IN A 127.0.0.2
 98.236.231.170 IN TXT "Listed by Propolis (aggressive tier)"
-67.2.107.175 IN A 127.0.0.2
-67.2.107.175 IN TXT "Listed by Propolis (aggressive tier)"
 76.228.107.175 IN A 127.0.0.2
 76.228.107.175 IN TXT "Listed by Propolis (aggressive tier)"
 61.69.47.178 IN A 127.0.0.2
