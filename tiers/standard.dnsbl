@@ -1,7 +1,7 @@
 ; Propolis DNSBL - standard tier
-; Generated: 2026-12-20T23:00:00Z
+; Generated: 2026-12-21T00:00:00Z
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. 2026122023 3600 600 86400 300
+@ IN SOA localhost. hostmaster.localhost. 2026122100 3600 600 86400 300
 @ IN NS localhost.
 121.78.52.1 IN A 127.0.0.2
 121.78.52.1 IN TXT "Listed by Propolis (standard tier)"
@@ -109,6 +109,8 @@ $TTL 300
 125.90.59.46 IN TXT "Listed by Propolis (standard tier)"
 85.91.59.46 IN A 127.0.0.2
 85.91.59.46 IN TXT "Listed by Propolis (standard tier)"
+240.109.59.46 IN A 127.0.0.2
+240.109.59.46 IN TXT "Listed by Propolis (standard tier)"
 186.62.98.46 IN A 127.0.0.2
 186.62.98.46 IN TXT "Listed by Propolis (standard tier)"
 111.36.100.46 IN A 127.0.0.2
@@ -241,8 +243,6 @@ $TTL 300
 102.149.225.68 IN TXT "Listed by Propolis (standard tier)"
 66.209.112.69 IN A 127.0.0.2
 66.209.112.69 IN TXT "Listed by Propolis (standard tier)"
-30.144.126.69 IN A 127.0.0.2
-30.144.126.69 IN TXT "Listed by Propolis (standard tier)"
 5.116.89.70 IN A 127.0.0.2
 5.116.89.70 IN TXT "Listed by Propolis (standard tier)"
 80.129.166.70 IN A 127.0.0.2
@@ -1109,8 +1109,6 @@ $TTL 300
 94.76.104.222 IN TXT "Listed by Propolis (standard tier)"
 6.176.120.222 IN A 127.0.0.2
 6.176.120.222 IN TXT "Listed by Propolis (standard tier)"
-237.179.138.222 IN A 127.0.0.2
-237.179.138.222 IN TXT "Listed by Propolis (standard tier)"
 91.243.191.222 IN A 127.0.0.2
 91.243.191.222 IN TXT "Listed by Propolis (standard tier)"
 57.232.219.222 IN A 127.0.0.2
