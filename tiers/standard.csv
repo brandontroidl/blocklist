@@ -1,7 +1,7 @@
 ip,first_seen,last_seen,categories,events,signals
 1.52.78.121,2026-12-19T05:00:00Z,2026-12-20T14:00:00Z,1,8,honeypot_connection;honeypot_login_attempt
 2.55.88.129,2026-12-19T16:00:00Z,2026-12-19T16:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
-2.57.121.25,2026-12-01T21:00:00Z,2026-12-21T14:00:00Z,1,716,honeypot_connection;honeypot_login_attempt
+2.57.121.25,2026-12-01T21:00:00Z,2026-12-21T15:00:00Z,1,718,honeypot_connection;honeypot_login_attempt
 2.57.121.112,2026-12-01T22:00:00Z,2026-12-21T14:00:00Z,1,686,honeypot_connection;honeypot_login_attempt
 4.240.126.25,2026-12-20T14:00:00Z,2026-12-20T14:00:00Z,1,4,honeypot_connection;honeypot_login_attempt
 5.30.173.101,2026-12-20T18:00:00Z,2026-12-20T18:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
@@ -58,7 +58,7 @@ ip,first_seen,last_seen,categories,events,signals
 43.159.133.179,2026-12-19T16:00:00Z,2026-12-19T16:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 43.167.29.253,2026-12-20T17:00:00Z,2026-12-20T17:00:00Z,1,4,honeypot_connection;honeypot_login_attempt
 43.228.112.254,2026-12-21T15:00:00Z,2026-12-21T15:00:00Z,1,4,honeypot_connection;honeypot_login_attempt
-43.250.204.91,2026-12-20T19:00:00Z,2026-12-21T15:00:00Z,1,252,honeypot_connection;honeypot_login_attempt
+43.250.204.91,2026-12-20T19:00:00Z,2026-12-21T15:00:00Z,1,254,honeypot_connection;honeypot_login_attempt
 45.13.91.183,2026-12-21T13:00:00Z,2026-12-21T13:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 45.32.129.115,2026-12-20T08:00:00Z,2026-12-20T08:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 45.32.225.104,2026-12-20T13:00:00Z,2026-12-20T13:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
@@ -157,6 +157,7 @@ ip,first_seen,last_seen,categories,events,signals
 79.112.11.161,2026-12-19T21:00:00Z,2026-12-19T21:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 79.138.90.195,2026-12-18T21:00:00Z,2026-12-20T11:00:00Z,1,6,honeypot_connection;honeypot_login_attempt
 80.82.77.202,2026-12-16T09:00:00Z,2026-12-21T05:00:00Z,1,5,honeypot_connection;honeypot_login_attempt
+80.94.92.55,2026-12-02T01:00:00Z,2026-12-20T15:00:00Z,1,343,honeypot_command_exec;honeypot_connection;honeypot_login_attempt;honeypot_session_end
 80.94.95.115,2026-12-17T09:00:00Z,2026-12-20T23:00:00Z,1,10,honeypot_connection;honeypot_login_attempt
 80.94.95.116,2026-12-17T09:00:00Z,2026-12-20T23:00:00Z,1,10,honeypot_connection;honeypot_login_attempt
 80.94.95.118,2026-12-17T09:00:00Z,2026-12-21T15:00:00Z,1,76,honeypot_connection;honeypot_login_attempt
@@ -234,7 +235,6 @@ ip,first_seen,last_seen,categories,events,signals
 103.67.152.201,2026-12-19T16:00:00Z,2026-12-19T16:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 103.156.18.36,2026-12-20T13:00:00Z,2026-12-20T13:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 103.161.93.53,2026-12-19T08:00:00Z,2026-12-20T20:00:00Z,1,4,honeypot_connection;honeypot_login_attempt
-103.163.44.10,2026-12-19T15:00:00Z,2026-12-19T15:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 103.163.106.146,2026-12-18T03:00:00Z,2026-12-20T22:00:00Z,1,4,honeypot_connection;honeypot_login_attempt
 103.165.207.82,2026-12-21T05:00:00Z,2026-12-21T05:00:00Z,1,4,honeypot_connection;honeypot_login_attempt
 103.175.242.45,2026-12-19T21:00:00Z,2026-12-20T22:00:00Z,1,4,honeypot_connection;honeypot_login_attempt
@@ -340,7 +340,6 @@ ip,first_seen,last_seen,categories,events,signals
 142.11.208.35,2026-12-20T14:00:00Z,2026-12-20T14:00:00Z,1,4,honeypot_connection;honeypot_login_attempt
 142.93.162.15,2026-12-21T07:00:00Z,2026-12-21T07:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 143.198.52.240,2026-12-20T10:00:00Z,2026-12-20T10:00:00Z,2,23,catchall_probe;honeypot_command_exec;honeypot_connection;honeypot_login_attempt;honeypot_session_end
-146.70.247.110,2026-12-11T06:00:00Z,2026-12-19T15:00:00Z,1,23,honeypot_connection;honeypot_login_attempt
 146.120.55.42,2026-12-17T16:00:00Z,2026-12-20T22:00:00Z,1,6,honeypot_connection;honeypot_login_attempt;honeypot_session_end
 146.120.201.20,2026-12-20T18:00:00Z,2026-12-20T18:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 146.120.251.154,2026-12-19T17:00:00Z,2026-12-19T17:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
@@ -358,7 +357,7 @@ ip,first_seen,last_seen,categories,events,signals
 152.32.139.228,2026-12-21T15:00:00Z,2026-12-21T15:00:00Z,1,7,honeypot_connection;honeypot_login_attempt
 152.32.211.187,2026-12-20T10:00:00Z,2026-12-20T10:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 152.32.223.215,2026-12-05T01:00:00Z,2026-12-20T18:00:00Z,1,16,honeypot_command_exec;honeypot_connection;honeypot_login_attempt
-152.53.187.66,2026-12-12T13:00:00Z,2026-12-21T15:00:00Z,1,21280,honeypot_connection;honeypot_login_attempt
+152.53.187.66,2026-12-12T13:00:00Z,2026-12-21T15:00:00Z,1,21324,honeypot_connection;honeypot_login_attempt
 152.67.196.232,2026-12-19T23:00:00Z,2026-12-19T23:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
 155.4.5.43,2026-12-17T05:00:00Z,2026-12-20T22:00:00Z,1,4,honeypot_connection;honeypot_login_attempt
 155.4.5.46,2026-12-21T04:00:00Z,2026-12-21T04:00:00Z,1,2,honeypot_connection;honeypot_login_attempt
