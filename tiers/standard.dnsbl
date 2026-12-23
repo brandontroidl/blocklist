@@ -1,8 +1,10 @@
 ; Propolis DNSBL - standard tier
-; Generated: 2026-12-23T16:00:00Z
+; Generated: 2026-12-23T17:00:00Z
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. 2026122316 3600 600 86400 300
+@ IN SOA localhost. hostmaster.localhost. 2026122317 3600 600 86400 300
 @ IN NS localhost.
+150.56.193.1 IN A 127.0.0.2
+150.56.193.1 IN TXT "Listed by Propolis (standard tier)"
 130.192.235.1 IN A 127.0.0.2
 130.192.235.1 IN TXT "Listed by Propolis (standard tier)"
 131.192.235.1 IN A 127.0.0.2
@@ -21,22 +23,34 @@ $TTL 300
 36.20.180.4 IN TXT "Listed by Propolis (standard tier)"
 203.76.2.5 IN A 127.0.0.2
 203.76.2.5 IN TXT "Listed by Propolis (standard tier)"
+144.212.140.5 IN A 127.0.0.2
+144.212.140.5 IN TXT "Listed by Propolis (standard tier)"
 160.55.161.5 IN A 127.0.0.2
 160.55.161.5 IN TXT "Listed by Propolis (standard tier)"
+99.140.226.5 IN A 127.0.0.2
+99.140.226.5 IN TXT "Listed by Propolis (standard tier)"
 9.18.236.5 IN A 127.0.0.2
 9.18.236.5 IN TXT "Listed by Propolis (standard tier)"
 107.181.5.12 IN A 127.0.0.2
 107.181.5.12 IN TXT "Listed by Propolis (standard tier)"
+247.181.131.12 IN A 127.0.0.2
+247.181.131.12 IN TXT "Listed by Propolis (standard tier)"
 34.254.18.14 IN A 127.0.0.2
 34.254.18.14 IN TXT "Listed by Propolis (standard tier)"
+131.103.103.14 IN A 127.0.0.2
+131.103.103.14 IN TXT "Listed by Propolis (standard tier)"
 123.221.116.14 IN A 127.0.0.2
 123.221.116.14 IN TXT "Listed by Propolis (standard tier)"
+40.235.153.14 IN A 127.0.0.2
+40.235.153.14 IN TXT "Listed by Propolis (standard tier)"
 93.52.235.15 IN A 127.0.0.2
 93.52.235.15 IN TXT "Listed by Propolis (standard tier)"
 11.5.97.18 IN A 127.0.0.2
 11.5.97.18 IN TXT "Listed by Propolis (standard tier)"
 121.45.46.20 IN A 127.0.0.2
 121.45.46.20 IN TXT "Listed by Propolis (standard tier)"
+87.179.96.20 IN A 127.0.0.2
+87.179.96.20 IN TXT "Listed by Propolis (standard tier)"
 148.9.244.20 IN A 127.0.0.2
 148.9.244.20 IN TXT "Listed by Propolis (standard tier)"
 246.37.94.23 IN A 127.0.0.2
@@ -45,6 +59,8 @@ $TTL 300
 11.203.227.23 IN TXT "Listed by Propolis (standard tier)"
 150.245.242.23 IN A 127.0.0.2
 150.245.242.23 IN TXT "Listed by Propolis (standard tier)"
+64.9.22.24 IN A 127.0.0.2
+64.9.22.24 IN TXT "Listed by Propolis (standard tier)"
 179.235.45.24 IN A 127.0.0.2
 179.235.45.24 IN TXT "Listed by Propolis (standard tier)"
 78.98.149.24 IN A 127.0.0.2
@@ -57,6 +73,8 @@ $TTL 300
 154.107.123.27 IN TXT "Listed by Propolis (standard tier)"
 67.85.11.31 IN A 127.0.0.2
 67.85.11.31 IN TXT "Listed by Propolis (standard tier)"
+144.253.28.31 IN A 127.0.0.2
+144.253.28.31 IN TXT "Listed by Propolis (standard tier)"
 189.68.41.31 IN A 127.0.0.2
 189.68.41.31 IN TXT "Listed by Propolis (standard tier)"
 98.84.41.31 IN A 127.0.0.2
@@ -73,6 +91,8 @@ $TTL 300
 46.0.173.31 IN TXT "Listed by Propolis (standard tier)"
 182.2.173.31 IN A 127.0.0.2
 182.2.173.31 IN TXT "Listed by Propolis (standard tier)"
+170.8.173.31 IN A 127.0.0.2
+170.8.173.31 IN TXT "Listed by Propolis (standard tier)"
 66.31.173.31 IN A 127.0.0.2
 66.31.173.31 IN TXT "Listed by Propolis (standard tier)"
 222.66.173.31 IN A 127.0.0.2
@@ -83,16 +103,28 @@ $TTL 300
 38.54.208.31 IN TXT "Listed by Propolis (standard tier)"
 150.75.14.34 IN A 127.0.0.2
 150.75.14.34 IN TXT "Listed by Propolis (standard tier)"
+222.125.77.34 IN A 127.0.0.2
+222.125.77.34 IN TXT "Listed by Propolis (standard tier)"
+235.242.77.34 IN A 127.0.0.2
+235.242.77.34 IN TXT "Listed by Propolis (standard tier)"
+116.22.140.34 IN A 127.0.0.2
+116.22.140.34 IN TXT "Listed by Propolis (standard tier)"
 7.248.146.34 IN A 127.0.0.2
 7.248.146.34 IN TXT "Listed by Propolis (standard tier)"
 251.163.206.35 IN A 127.0.0.2
 251.163.206.35 IN TXT "Listed by Propolis (standard tier)"
+99.67.210.35 IN A 127.0.0.2
+99.67.210.35 IN TXT "Listed by Propolis (standard tier)"
 207.228.210.35 IN A 127.0.0.2
 207.228.210.35 IN TXT "Listed by Propolis (standard tier)"
+167.32.244.35 IN A 127.0.0.2
+167.32.244.35 IN TXT "Listed by Propolis (standard tier)"
 247.176.50.36 IN A 127.0.0.2
 247.176.50.36 IN TXT "Listed by Propolis (standard tier)"
 82.33.64.36 IN A 127.0.0.2
 82.33.64.36 IN TXT "Listed by Propolis (standard tier)"
+241.227.67.36 IN A 127.0.0.2
+241.227.67.36 IN TXT "Listed by Propolis (standard tier)"
 71.229.139.36 IN A 127.0.0.2
 71.229.139.36 IN TXT "Listed by Propolis (standard tier)"
 122.31.212.36 IN A 127.0.0.2
@@ -105,12 +137,16 @@ $TTL 300
 162.222.120.37 IN TXT "Listed by Propolis (standard tier)"
 11.45.238.37 IN A 127.0.0.2
 11.45.238.37 IN TXT "Listed by Propolis (standard tier)"
+106.232.35.38 IN A 127.0.0.2
+106.232.35.38 IN TXT "Listed by Propolis (standard tier)"
 191.71.45.38 IN A 127.0.0.2
 191.71.45.38 IN TXT "Listed by Propolis (standard tier)"
 61.189.47.38 IN A 127.0.0.2
 61.189.47.38 IN TXT "Listed by Propolis (standard tier)"
 81.254.96.38 IN A 127.0.0.2
 81.254.96.38 IN TXT "Listed by Propolis (standard tier)"
+55.252.141.38 IN A 127.0.0.2
+55.252.141.38 IN TXT "Listed by Propolis (standard tier)"
 98.145.183.38 IN A 127.0.0.2
 98.145.183.38 IN TXT "Listed by Propolis (standard tier)"
 228.223.224.38 IN A 127.0.0.2
@@ -121,14 +157,22 @@ $TTL 300
 248.114.109.39 IN TXT "Listed by Propolis (standard tier)"
 134.28.38.41 IN A 127.0.0.2
 134.28.38.41 IN TXT "Listed by Propolis (standard tier)"
+139.121.175.41 IN A 127.0.0.2
+139.121.175.41 IN TXT "Listed by Propolis (standard tier)"
+199.60.230.41 IN A 127.0.0.2
+199.60.230.41 IN TXT "Listed by Propolis (standard tier)"
 18.33.51.42 IN A 127.0.0.2
 18.33.51.42 IN TXT "Listed by Propolis (standard tier)"
 47.87.235.42 IN A 127.0.0.2
 47.87.235.42 IN TXT "Listed by Propolis (standard tier)"
 76.116.98.43 IN A 127.0.0.2
 76.116.98.43 IN TXT "Listed by Propolis (standard tier)"
+189.92.128.43 IN A 127.0.0.2
+189.92.128.43 IN TXT "Listed by Propolis (standard tier)"
 206.87.129.43 IN A 127.0.0.2
 206.87.129.43 IN TXT "Listed by Propolis (standard tier)"
+201.234.130.43 IN A 127.0.0.2
+201.234.130.43 IN TXT "Listed by Propolis (standard tier)"
 68.15.133.43 IN A 127.0.0.2
 68.15.133.43 IN TXT "Listed by Propolis (standard tier)"
 2.168.133.43 IN A 127.0.0.2
@@ -137,6 +181,10 @@ $TTL 300
 237.186.133.43 IN TXT "Listed by Propolis (standard tier)"
 146.214.133.43 IN A 127.0.0.2
 146.214.133.43 IN TXT "Listed by Propolis (standard tier)"
+208.138.153.43 IN A 127.0.0.2
+208.138.153.43 IN TXT "Listed by Propolis (standard tier)"
+139.249.155.43 IN A 127.0.0.2
+139.249.155.43 IN TXT "Listed by Propolis (standard tier)"
 122.105.163.43 IN A 127.0.0.2
 122.105.163.43 IN TXT "Listed by Propolis (standard tier)"
 20.161.230.43 IN A 127.0.0.2
@@ -175,6 +223,8 @@ $TTL 300
 122.48.159.45 IN TXT "Listed by Propolis (standard tier)"
 72.92.194.45 IN A 127.0.0.2
 72.92.194.45 IN TXT "Listed by Propolis (standard tier)"
+13.118.226.45 IN A 127.0.0.2
+13.118.226.45 IN TXT "Listed by Propolis (standard tier)"
 27.246.8.46 IN A 127.0.0.2
 27.246.8.46 IN TXT "Listed by Propolis (standard tier)"
 143.36.44.46 IN A 127.0.0.2
@@ -195,6 +245,8 @@ $TTL 300
 229.152.124.49 IN TXT "Listed by Propolis (standard tier)"
 240.152.124.49 IN A 127.0.0.2
 240.152.124.49 IN TXT "Listed by Propolis (standard tier)"
+41.153.124.49 IN A 127.0.0.2
+41.153.124.49 IN TXT "Listed by Propolis (standard tier)"
 214.10.188.49 IN A 127.0.0.2
 214.10.188.49 IN TXT "Listed by Propolis (standard tier)"
 167.151.68.51 IN A 127.0.0.2
@@ -207,12 +259,20 @@ $TTL 300
 197.246.36.54 IN TXT "Listed by Propolis (standard tier)"
 114.39.131.57 IN A 127.0.0.2
 114.39.131.57 IN TXT "Listed by Propolis (standard tier)"
+153.39.154.57 IN A 127.0.0.2
+153.39.154.57 IN TXT "Listed by Propolis (standard tier)"
 45.121.152.58 IN A 127.0.0.2
 45.121.152.58 IN TXT "Listed by Propolis (standard tier)"
 77.61.177.58 IN A 127.0.0.2
 77.61.177.58 IN TXT "Listed by Propolis (standard tier)"
+238.207.215.58 IN A 127.0.0.2
+238.207.215.58 IN TXT "Listed by Propolis (standard tier)"
+70.2.8.59 IN A 127.0.0.2
+70.2.8.59 IN TXT "Listed by Propolis (standard tier)"
 23.7.98.59 IN A 127.0.0.2
 23.7.98.59 IN TXT "Listed by Propolis (standard tier)"
+94.239.149.59 IN A 127.0.0.2
+94.239.149.59 IN TXT "Listed by Propolis (standard tier)"
 174.8.166.60 IN A 127.0.0.2
 174.8.166.60 IN TXT "Listed by Propolis (standard tier)"
 36.54.172.60 IN A 127.0.0.2
@@ -221,12 +281,18 @@ $TTL 300
 54.44.2.61 IN TXT "Listed by Propolis (standard tier)"
 194.212.2.61 IN A 127.0.0.2
 194.212.2.61 IN TXT "Listed by Propolis (standard tier)"
+177.228.2.61 IN A 127.0.0.2
+177.228.2.61 IN TXT "Listed by Propolis (standard tier)"
 15.239.246.61 IN A 127.0.0.2
 15.239.246.61 IN TXT "Listed by Propolis (standard tier)"
 249.146.50.62 IN A 127.0.0.2
 249.146.50.62 IN TXT "Listed by Propolis (standard tier)"
+107.237.150.62 IN A 127.0.0.2
+107.237.150.62 IN TXT "Listed by Propolis (standard tier)"
 70.82.183.62 IN A 127.0.0.2
 70.82.183.62 IN TXT "Listed by Propolis (standard tier)"
+54.212.201.62 IN A 127.0.0.2
+54.212.201.62 IN TXT "Listed by Propolis (standard tier)"
 103.103.221.62 IN A 127.0.0.2
 103.103.221.62 IN TXT "Listed by Propolis (standard tier)"
 54.20.231.62 IN A 127.0.0.2
@@ -247,8 +313,12 @@ $TTL 300
 227.134.20.65 IN TXT "Listed by Propolis (standard tier)"
 3.138.20.65 IN A 127.0.0.2
 3.138.20.65 IN TXT "Listed by Propolis (standard tier)"
+137.146.20.65 IN A 127.0.0.2
+137.146.20.65 IN TXT "Listed by Propolis (standard tier)"
 231.169.20.65 IN A 127.0.0.2
 231.169.20.65 IN TXT "Listed by Propolis (standard tier)"
+176.173.20.65 IN A 127.0.0.2
+176.173.20.65 IN TXT "Listed by Propolis (standard tier)"
 47.187.20.65 IN A 127.0.0.2
 47.187.20.65 IN TXT "Listed by Propolis (standard tier)"
 148.198.20.65 IN A 127.0.0.2
@@ -283,6 +353,8 @@ $TTL 300
 147.251.124.69 IN TXT "Listed by Propolis (standard tier)"
 72.67.35.70 IN A 127.0.0.2
 72.67.35.70 IN TXT "Listed by Propolis (standard tier)"
+94.129.166.70 IN A 127.0.0.2
+94.129.166.70 IN TXT "Listed by Propolis (standard tier)"
 24.235.183.70 IN A 127.0.0.2
 24.235.183.70 IN TXT "Listed by Propolis (standard tier)"
 195.206.34.71 IN A 127.0.0.2
@@ -293,14 +365,20 @@ $TTL 300
 66.235.211.71 IN TXT "Listed by Propolis (standard tier)"
 139.27.235.71 IN A 127.0.0.2
 139.27.235.71 IN TXT "Listed by Propolis (standard tier)"
+16.33.215.72 IN A 127.0.0.2
+16.33.215.72 IN TXT "Listed by Propolis (standard tier)"
 70.44.215.72 IN A 127.0.0.2
 70.44.215.72 IN TXT "Listed by Propolis (standard tier)"
 190.18.255.72 IN A 127.0.0.2
 190.18.255.72 IN TXT "Listed by Propolis (standard tier)"
 111.244.193.74 IN A 127.0.0.2
 111.244.193.74 IN TXT "Listed by Propolis (standard tier)"
+56.177.208.74 IN A 127.0.0.2
+56.177.208.74 IN TXT "Listed by Propolis (standard tier)"
 246.100.209.74 IN A 127.0.0.2
 246.100.209.74 IN TXT "Listed by Propolis (standard tier)"
+167.18.0.76 IN A 127.0.0.2
+167.18.0.76 IN TXT "Listed by Propolis (standard tier)"
 53.69.11.76 IN A 127.0.0.2
 53.69.11.76 IN TXT "Listed by Propolis (standard tier)"
 204.110.30.76 IN A 127.0.0.2
@@ -341,6 +419,8 @@ $TTL 300
 217.34.159.79 IN TXT "Listed by Propolis (standard tier)"
 177.176.175.79 IN A 127.0.0.2
 177.176.175.79 IN TXT "Listed by Propolis (standard tier)"
+203.30.219.79 IN A 127.0.0.2
+203.30.219.79 IN TXT "Listed by Propolis (standard tier)"
 43.83.66.80 IN A 127.0.0.2
 43.83.66.80 IN TXT "Listed by Propolis (standard tier)"
 222.85.66.80 IN A 127.0.0.2
@@ -359,6 +439,8 @@ $TTL 300
 205.254.252.80 IN TXT "Listed by Propolis (standard tier)"
 126.33.12.81 IN A 127.0.0.2
 126.33.12.81 IN TXT "Listed by Propolis (standard tier)"
+248.75.214.81 IN A 127.0.0.2
+248.75.214.81 IN TXT "Listed by Propolis (standard tier)"
 15.14.226.81 IN A 127.0.0.2
 15.14.226.81 IN TXT "Listed by Propolis (standard tier)"
 205.128.226.81 IN A 127.0.0.2
@@ -381,6 +463,8 @@ $TTL 300
 100.250.209.83 IN TXT "Listed by Propolis (standard tier)"
 36.172.254.83 IN A 127.0.0.2
 36.172.254.83 IN TXT "Listed by Propolis (standard tier)"
+30.208.255.83 IN A 127.0.0.2
+30.208.255.83 IN TXT "Listed by Propolis (standard tier)"
 70.211.255.83 IN A 127.0.0.2
 70.211.255.83 IN TXT "Listed by Propolis (standard tier)"
 161.213.255.83 IN A 127.0.0.2
@@ -391,6 +475,8 @@ $TTL 300
 152.12.33.84 IN TXT "Listed by Propolis (standard tier)"
 152.255.248.84 IN A 127.0.0.2
 152.255.248.84 IN TXT "Listed by Propolis (standard tier)"
+150.241.250.84 IN A 127.0.0.2
+150.241.250.84 IN TXT "Listed by Propolis (standard tier)"
 133.224.10.85 IN A 127.0.0.2
 133.224.10.85 IN TXT "Listed by Propolis (standard tier)"
 134.224.10.85 IN A 127.0.0.2
@@ -411,12 +497,16 @@ $TTL 300
 181.43.138.85 IN TXT "Listed by Propolis (standard tier)"
 216.165.159.85 IN A 127.0.0.2
 216.165.159.85 IN TXT "Listed by Propolis (standard tier)"
+132.100.175.85 IN A 127.0.0.2
+132.100.175.85 IN TXT "Listed by Propolis (standard tier)"
 110.51.185.85 IN A 127.0.0.2
 110.51.185.85 IN TXT "Listed by Propolis (standard tier)"
 205.198.57.86 IN A 127.0.0.2
 205.198.57.86 IN TXT "Listed by Propolis (standard tier)"
 173.91.104.86 IN A 127.0.0.2
 173.91.104.86 IN TXT "Listed by Propolis (standard tier)"
+189.93.104.86 IN A 127.0.0.2
+189.93.104.86 IN TXT "Listed by Propolis (standard tier)"
 134.95.104.86 IN A 127.0.0.2
 134.95.104.86 IN TXT "Listed by Propolis (standard tier)"
 145.77.107.86 IN A 127.0.0.2
@@ -465,6 +555,8 @@ $TTL 300
 17.253.245.91 IN TXT "Listed by Propolis (standard tier)"
 57.182.247.91 IN A 127.0.0.2
 57.182.247.91 IN TXT "Listed by Propolis (standard tier)"
+215.41.38.92 IN A 127.0.0.2
+215.41.38.92 IN TXT "Listed by Propolis (standard tier)"
 32.154.52.92 IN A 127.0.0.2
 32.154.52.92 IN TXT "Listed by Propolis (standard tier)"
 64.39.118.92 IN A 127.0.0.2
@@ -473,6 +565,8 @@ $TTL 300
 75.39.118.92 IN TXT "Listed by Propolis (standard tier)"
 78.39.118.92 IN A 127.0.0.2
 78.39.118.92 IN TXT "Listed by Propolis (standard tier)"
+215.128.240.92 IN A 127.0.0.2
+215.128.240.92 IN TXT "Listed by Propolis (standard tier)"
 122.109.123.93 IN A 127.0.0.2
 122.109.123.93 IN TXT "Listed by Propolis (standard tier)"
 16.105.26.94 IN A 127.0.0.2
@@ -481,6 +575,8 @@ $TTL 300
 133.189.82.94 IN TXT "Listed by Propolis (standard tier)"
 7.152.156.94 IN A 127.0.0.2
 7.152.156.94 IN TXT "Listed by Propolis (standard tier)"
+233.207.204.94 IN A 127.0.0.2
+233.207.204.94 IN TXT "Listed by Propolis (standard tier)"
 3.13.243.94 IN A 127.0.0.2
 3.13.243.94 IN TXT "Listed by Propolis (standard tier)"
 26.255.255.94 IN A 127.0.0.2
@@ -497,6 +593,8 @@ $TTL 300
 165.70.216.95 IN TXT "Listed by Propolis (standard tier)"
 42.175.78.96 IN A 127.0.0.2
 42.175.78.96 IN TXT "Listed by Propolis (standard tier)"
+240.76.120.97 IN A 127.0.0.2
+240.76.120.97 IN TXT "Listed by Propolis (standard tier)"
 50.100.172.98 IN A 127.0.0.2
 50.100.172.98 IN TXT "Listed by Propolis (standard tier)"
 61.206.114.99 IN A 127.0.0.2
@@ -513,6 +611,8 @@ $TTL 300
 4.114.36.101 IN TXT "Listed by Propolis (standard tier)"
 204.116.36.101 IN A 127.0.0.2
 204.116.36.101 IN TXT "Listed by Propolis (standard tier)"
+56.20.47.101 IN A 127.0.0.2
+56.20.47.101 IN TXT "Listed by Propolis (standard tier)"
 41.148.210.102 IN A 127.0.0.2
 41.148.210.102 IN TXT "Listed by Propolis (standard tier)"
 186.45.220.102 IN A 127.0.0.2
@@ -551,8 +651,12 @@ $TTL 300
 193.87.110.103 IN TXT "Listed by Propolis (standard tier)"
 170.56.115.103 IN A 127.0.0.2
 170.56.115.103 IN TXT "Listed by Propolis (standard tier)"
+42.53.123.103 IN A 127.0.0.2
+42.53.123.103 IN TXT "Listed by Propolis (standard tier)"
 77.107.124.103 IN A 127.0.0.2
 77.107.124.103 IN TXT "Listed by Propolis (standard tier)"
+97.107.124.103 IN A 127.0.0.2
+97.107.124.103 IN TXT "Listed by Propolis (standard tier)"
 234.56.149.103 IN A 127.0.0.2
 234.56.149.103 IN TXT "Listed by Propolis (standard tier)"
 53.93.161.103 IN A 127.0.0.2
@@ -569,6 +673,8 @@ $TTL 300
 190.90.169.103 IN TXT "Listed by Propolis (standard tier)"
 54.91.169.103 IN A 127.0.0.2
 54.91.169.103 IN TXT "Listed by Propolis (standard tier)"
+241.236.172.103 IN A 127.0.0.2
+241.236.172.103 IN TXT "Listed by Propolis (standard tier)"
 40.80.174.103 IN A 127.0.0.2
 40.80.174.103 IN TXT "Listed by Propolis (standard tier)"
 146.160.176.103 IN A 127.0.0.2
@@ -593,10 +699,10 @@ $TTL 300
 141.53.234.103 IN TXT "Listed by Propolis (standard tier)"
 6.114.237.103 IN A 127.0.0.2
 6.114.237.103 IN TXT "Listed by Propolis (standard tier)"
+251.21.247.103 IN A 127.0.0.2
+251.21.247.103 IN TXT "Listed by Propolis (standard tier)"
 14.143.251.103 IN A 127.0.0.2
 14.143.251.103 IN TXT "Listed by Propolis (standard tier)"
-90.200.255.103 IN A 127.0.0.2
-90.200.255.103 IN TXT "Listed by Propolis (standard tier)"
 31.197.34.104 IN A 127.0.0.2
 31.197.34.104 IN TXT "Listed by Propolis (standard tier)"
 190.229.36.104 IN A 127.0.0.2
@@ -607,6 +713,8 @@ $TTL 300
 126.72.244.104 IN TXT "Listed by Propolis (standard tier)"
 113.79.244.104 IN A 127.0.0.2
 113.79.244.104 IN TXT "Listed by Propolis (standard tier)"
+149.232.158.105 IN A 127.0.0.2
+149.232.158.105 IN TXT "Listed by Propolis (standard tier)"
 142.231.187.105 IN A 127.0.0.2
 142.231.187.105 IN TXT "Listed by Propolis (standard tier)"
 155.231.187.105 IN A 127.0.0.2
@@ -615,10 +723,14 @@ $TTL 300
 136.199.13.106 IN TXT "Listed by Propolis (standard tier)"
 71.96.150.107 IN A 127.0.0.2
 71.96.150.107 IN TXT "Listed by Propolis (standard tier)"
+218.15.155.107 IN A 127.0.0.2
+218.15.155.107 IN TXT "Listed by Propolis (standard tier)"
 181.71.172.107 IN A 127.0.0.2
 181.71.172.107 IN TXT "Listed by Propolis (standard tier)"
 218.53.174.107 IN A 127.0.0.2
 218.53.174.107 IN TXT "Listed by Propolis (standard tier)"
+199.166.208.107 IN A 127.0.0.2
+199.166.208.107 IN TXT "Listed by Propolis (standard tier)"
 13.69.181.108 IN A 127.0.0.2
 13.69.181.108 IN TXT "Listed by Propolis (standard tier)"
 101.134.181.108 IN A 127.0.0.2
@@ -631,16 +743,28 @@ $TTL 300
 26.98.30.111 IN TXT "Listed by Propolis (standard tier)"
 78.143.50.111 IN A 127.0.0.2
 78.143.50.111 IN TXT "Listed by Propolis (standard tier)"
+73.17.70.111 IN A 127.0.0.2
+73.17.70.111 IN TXT "Listed by Propolis (standard tier)"
+254.23.70.111 IN A 127.0.0.2
+254.23.70.111 IN TXT "Listed by Propolis (standard tier)"
 158.29.70.111 IN A 127.0.0.2
 158.29.70.111 IN TXT "Listed by Propolis (standard tier)"
+6.32.70.111 IN A 127.0.0.2
+6.32.70.111 IN TXT "Listed by Propolis (standard tier)"
 51.32.70.111 IN A 127.0.0.2
 51.32.70.111 IN TXT "Listed by Propolis (standard tier)"
+52.32.70.111 IN A 127.0.0.2
+52.32.70.111 IN TXT "Listed by Propolis (standard tier)"
 182.49.70.111 IN A 127.0.0.2
 182.49.70.111 IN TXT "Listed by Propolis (standard tier)"
 190.127.171.111 IN A 127.0.0.2
 190.127.171.111 IN TXT "Listed by Propolis (standard tier)"
+9.127.30.112 IN A 127.0.0.2
+9.127.30.112 IN TXT "Listed by Propolis (standard tier)"
 23.188.66.112 IN A 127.0.0.2
 23.188.66.112 IN TXT "Listed by Propolis (standard tier)"
+178.146.86.112 IN A 127.0.0.2
+178.146.86.112 IN TXT "Listed by Propolis (standard tier)"
 213.111.120.112 IN A 127.0.0.2
 213.111.120.112 IN TXT "Listed by Propolis (standard tier)"
 125.26.161.112 IN A 127.0.0.2
@@ -663,6 +787,8 @@ $TTL 300
 146.122.245.115 IN TXT "Listed by Propolis (standard tier)"
 166.143.48.116 IN A 127.0.0.2
 166.143.48.116 IN TXT "Listed by Propolis (standard tier)"
+242.94.114.116 IN A 127.0.0.2
+242.94.114.116 IN TXT "Listed by Propolis (standard tier)"
 73.166.158.117 IN A 127.0.0.2
 73.166.158.117 IN TXT "Listed by Propolis (standard tier)"
 241.1.205.117 IN A 127.0.0.2
@@ -683,18 +809,32 @@ $TTL 300
 66.168.130.118 IN TXT "Listed by Propolis (standard tier)"
 226.23.196.118 IN A 127.0.0.2
 226.23.196.118 IN TXT "Listed by Propolis (standard tier)"
+188.147.18.119 IN A 127.0.0.2
+188.147.18.119 IN TXT "Listed by Propolis (standard tier)"
 144.233.152.119 IN A 127.0.0.2
 144.233.152.119 IN TXT "Listed by Propolis (standard tier)"
 238.149.187.119 IN A 127.0.0.2
 238.149.187.119 IN TXT "Listed by Propolis (standard tier)"
+243.156.205.119 IN A 127.0.0.2
+243.156.205.119 IN TXT "Listed by Propolis (standard tier)"
+75.177.48.120 IN A 127.0.0.2
+75.177.48.120 IN TXT "Listed by Propolis (standard tier)"
+220.10.138.120 IN A 127.0.0.2
+220.10.138.120 IN TXT "Listed by Propolis (standard tier)"
 122.67.209.120 IN A 127.0.0.2
 122.67.209.120 IN TXT "Listed by Propolis (standard tier)"
 246.169.73.121 IN A 127.0.0.2
 246.169.73.121 IN TXT "Listed by Propolis (standard tier)"
 141.47.135.121 IN A 127.0.0.2
 141.47.135.121 IN TXT "Listed by Propolis (standard tier)"
+107.4.168.121 IN A 127.0.0.2
+107.4.168.121 IN TXT "Listed by Propolis (standard tier)"
+105.80.160.122 IN A 127.0.0.2
+105.80.160.122 IN TXT "Listed by Propolis (standard tier)"
 144.127.163.122 IN A 127.0.0.2
 144.127.163.122 IN TXT "Listed by Propolis (standard tier)"
+21.154.166.122 IN A 127.0.0.2
+21.154.166.122 IN TXT "Listed by Propolis (standard tier)"
 73.123.168.122 IN A 127.0.0.2
 73.123.168.122 IN TXT "Listed by Propolis (standard tier)"
 140.111.170.122 IN A 127.0.0.2
@@ -707,6 +847,8 @@ $TTL 300
 169.192.123.123 IN TXT "Listed by Propolis (standard tier)"
 174.33.253.123 IN A 127.0.0.2
 174.33.253.123 IN TXT "Listed by Propolis (standard tier)"
+11.64.11.124 IN A 127.0.0.2
+11.64.11.124 IN TXT "Listed by Propolis (standard tier)"
 119.100.13.124 IN A 127.0.0.2
 119.100.13.124 IN TXT "Listed by Propolis (standard tier)"
 17.4.43.124 IN A 127.0.0.2
@@ -715,10 +857,14 @@ $TTL 300
 226.18.109.124 IN TXT "Listed by Propolis (standard tier)"
 26.45.160.124 IN A 127.0.0.2
 26.45.160.124 IN TXT "Listed by Propolis (standard tier)"
+12.255.195.124 IN A 127.0.0.2
+12.255.195.124 IN TXT "Listed by Propolis (standard tier)"
 52.169.239.124 IN A 127.0.0.2
 52.169.239.124 IN TXT "Listed by Propolis (standard tier)"
 122.74.41.125 IN A 127.0.0.2
 122.74.41.125 IN TXT "Listed by Propolis (standard tier)"
+158.249.130.125 IN A 127.0.0.2
+158.249.130.125 IN TXT "Listed by Propolis (standard tier)"
 27.194.227.125 IN A 127.0.0.2
 27.194.227.125 IN TXT "Listed by Propolis (standard tier)"
 70.69.193.128 IN A 127.0.0.2
@@ -747,14 +893,20 @@ $TTL 300
 92.46.135.139 IN TXT "Listed by Propolis (standard tier)"
 46.60.135.139 IN A 127.0.0.2
 46.60.135.139 IN TXT "Listed by Propolis (standard tier)"
+6.240.213.139 IN A 127.0.0.2
+6.240.213.139 IN TXT "Listed by Propolis (standard tier)"
 65.232.150.140 IN A 127.0.0.2
 65.232.150.140 IN TXT "Listed by Propolis (standard tier)"
 66.17.11.141 IN A 127.0.0.2
 66.17.11.141 IN TXT "Listed by Propolis (standard tier)"
 60.144.94.141 IN A 127.0.0.2
 60.144.94.141 IN TXT "Listed by Propolis (standard tier)"
+134.237.94.141 IN A 127.0.0.2
+134.237.94.141 IN TXT "Listed by Propolis (standard tier)"
 183.182.148.141 IN A 127.0.0.2
 183.182.148.141 IN TXT "Listed by Propolis (standard tier)"
+56.144.164.141 IN A 127.0.0.2
+56.144.164.141 IN TXT "Listed by Propolis (standard tier)"
 76.78.202.143 IN A 127.0.0.2
 76.78.202.143 IN TXT "Listed by Propolis (standard tier)"
 80.20.255.143 IN A 127.0.0.2
@@ -769,6 +921,8 @@ $TTL 300
 147.130.48.144 IN TXT "Listed by Propolis (standard tier)"
 173.185.76.144 IN A 127.0.0.2
 173.185.76.144 IN TXT "Listed by Propolis (standard tier)"
+175.8.225.144 IN A 127.0.0.2
+175.8.225.144 IN TXT "Listed by Propolis (standard tier)"
 78.200.239.145 IN A 127.0.0.2
 78.200.239.145 IN TXT "Listed by Propolis (standard tier)"
 165.87.70.146 IN A 127.0.0.2
@@ -781,6 +935,8 @@ $TTL 300
 120.132.185.147 IN TXT "Listed by Propolis (standard tier)"
 94.40.54.149 IN A 127.0.0.2
 94.40.54.149 IN TXT "Listed by Propolis (standard tier)"
+134.62.54.149 IN A 127.0.0.2
+134.62.54.149 IN TXT "Listed by Propolis (standard tier)"
 163.22.88.149 IN A 127.0.0.2
 163.22.88.149 IN TXT "Listed by Propolis (standard tier)"
 186.133.129.150 IN A 127.0.0.2
@@ -793,6 +949,8 @@ $TTL 300
 138.219.95.151 IN TXT "Listed by Propolis (standard tier)"
 29.11.243.151 IN A 127.0.0.2
 29.11.243.151 IN TXT "Listed by Propolis (standard tier)"
+43.11.243.151 IN A 127.0.0.2
+43.11.243.151 IN TXT "Listed by Propolis (standard tier)"
 196.11.243.151 IN A 127.0.0.2
 196.11.243.151 IN TXT "Listed by Propolis (standard tier)"
 66.187.53.152 IN A 127.0.0.2
@@ -805,6 +963,8 @@ $TTL 300
 32.27.117.153 IN TXT "Listed by Propolis (standard tier)"
 128.199.232.153 IN A 127.0.0.2
 128.199.232.153 IN TXT "Listed by Propolis (standard tier)"
+138.144.14.154 IN A 127.0.0.2
+138.144.14.154 IN TXT "Listed by Propolis (standard tier)"
 237.196.83.154 IN A 127.0.0.2
 237.196.83.154 IN TXT "Listed by Propolis (standard tier)"
 144.216.84.154 IN A 127.0.0.2
@@ -813,6 +973,8 @@ $TTL 300
 174.186.124.154 IN TXT "Listed by Propolis (standard tier)"
 63.172.203.154 IN A 127.0.0.2
 63.172.203.154 IN TXT "Listed by Propolis (standard tier)"
+84.45.208.154 IN A 127.0.0.2
+84.45.208.154 IN TXT "Listed by Propolis (standard tier)"
 215.31.4.155 IN A 127.0.0.2
 215.31.4.155 IN TXT "Listed by Propolis (standard tier)"
 174.17.212.155 IN A 127.0.0.2
@@ -831,12 +993,18 @@ $TTL 300
 171.136.35.161 IN TXT "Listed by Propolis (standard tier)"
 212.84.217.162 IN A 127.0.0.2
 212.84.217.162 IN TXT "Listed by Propolis (standard tier)"
+184.5.238.162 IN A 127.0.0.2
+184.5.238.162 IN TXT "Listed by Propolis (standard tier)"
 228.5.7.163 IN A 127.0.0.2
 228.5.7.163 IN TXT "Listed by Propolis (standard tier)"
+133.177.53.163 IN A 127.0.0.2
+133.177.53.163 IN TXT "Listed by Propolis (standard tier)"
 1.45.41.164 IN A 127.0.0.2
 1.45.41.164 IN TXT "Listed by Propolis (standard tier)"
 37.105.52.164 IN A 127.0.0.2
 37.105.52.164 IN TXT "Listed by Propolis (standard tier)"
+143.48.22.165 IN A 127.0.0.2
+143.48.22.165 IN TXT "Listed by Propolis (standard tier)"
 14.129.56.165 IN A 127.0.0.2
 14.129.56.165 IN TXT "Listed by Propolis (standard tier)"
 164.242.73.165 IN A 127.0.0.2
@@ -853,20 +1021,26 @@ $TTL 300
 71.36.154.165 IN TXT "Listed by Propolis (standard tier)"
 83.63.154.165 IN A 127.0.0.2
 83.63.154.165 IN TXT "Listed by Propolis (standard tier)"
+4.152.154.165 IN A 127.0.0.2
+4.152.154.165 IN TXT "Listed by Propolis (standard tier)"
 92.204.227.165 IN A 127.0.0.2
 92.204.227.165 IN TXT "Listed by Propolis (standard tier)"
 208.211.245.165 IN A 127.0.0.2
 208.211.245.165 IN TXT "Listed by Propolis (standard tier)"
 113.204.142.166 IN A 127.0.0.2
 113.204.142.166 IN TXT "Listed by Propolis (standard tier)"
+105.103.150.166 IN A 127.0.0.2
+105.103.150.166 IN TXT "Listed by Propolis (standard tier)"
+90.8.71.167 IN A 127.0.0.2
+90.8.71.167 IN TXT "Listed by Propolis (standard tier)"
 194.131.197.169 IN A 127.0.0.2
 194.131.197.169 IN TXT "Listed by Propolis (standard tier)"
 68.161.62.170 IN A 127.0.0.2
 68.161.62.170 IN TXT "Listed by Propolis (standard tier)"
-185.229.78.170 IN A 127.0.0.2
-185.229.78.170 IN TXT "Listed by Propolis (standard tier)"
 106.123.211.171 IN A 127.0.0.2
 106.123.211.171 IN TXT "Listed by Propolis (standard tier)"
+151.70.217.171 IN A 127.0.0.2
+151.70.217.171 IN TXT "Listed by Propolis (standard tier)"
 118.134.11.172 IN A 127.0.0.2
 118.134.11.172 IN TXT "Listed by Propolis (standard tier)"
 105.137.96.172 IN A 127.0.0.2
@@ -893,6 +1067,8 @@ $TTL 300
 237.58.0.177 IN TXT "Listed by Propolis (standard tier)"
 48.214.3.177 IN A 127.0.0.2
 48.214.3.177 IN TXT "Listed by Propolis (standard tier)"
+46.214.36.177 IN A 127.0.0.2
+46.214.36.177 IN TXT "Listed by Propolis (standard tier)"
 90.161.203.177 IN A 127.0.0.2
 90.161.203.177 IN TXT "Listed by Propolis (standard tier)"
 250.134.215.177 IN A 127.0.0.2
@@ -907,12 +1083,18 @@ $TTL 300
 21.191.205.178 IN TXT "Listed by Propolis (standard tier)"
 101.134.83.179 IN A 127.0.0.2
 101.134.83.179 IN TXT "Listed by Propolis (standard tier)"
+17.210.176.179 IN A 127.0.0.2
+17.210.176.179 IN TXT "Listed by Propolis (standard tier)"
 49.218.184.179 IN A 127.0.0.2
 49.218.184.179 IN TXT "Listed by Propolis (standard tier)"
+68.147.76.180 IN A 127.0.0.2
+68.147.76.180 IN TXT "Listed by Propolis (standard tier)"
+232.245.183.180 IN A 127.0.0.2
+232.245.183.180 IN TXT "Listed by Propolis (standard tier)"
 83.128.210.180 IN A 127.0.0.2
 83.128.210.180 IN TXT "Listed by Propolis (standard tier)"
-102.113.52.181 IN A 127.0.0.2
-102.113.52.181 IN TXT "Listed by Propolis (standard tier)"
+134.53.205.181 IN A 127.0.0.2
+134.53.205.181 IN TXT "Listed by Propolis (standard tier)"
 164.174.212.181 IN A 127.0.0.2
 164.174.212.181 IN TXT "Listed by Propolis (standard tier)"
 165.161.18.182 IN A 127.0.0.2
@@ -935,6 +1117,8 @@ $TTL 300
 69.48.116.182 IN TXT "Listed by Propolis (standard tier)"
 238.35.156.182 IN A 127.0.0.2
 238.35.156.182 IN TXT "Listed by Propolis (standard tier)"
+83.190.181.182 IN A 127.0.0.2
+83.190.181.182 IN TXT "Listed by Propolis (standard tier)"
 172.220.16.183 IN A 127.0.0.2
 172.220.16.183 IN TXT "Listed by Propolis (standard tier)"
 222.217.87.183 IN A 127.0.0.2
@@ -943,6 +1127,8 @@ $TTL 300
 195.220.104.183 IN TXT "Listed by Propolis (standard tier)"
 192.11.171.183 IN A 127.0.0.2
 192.11.171.183 IN TXT "Listed by Propolis (standard tier)"
+149.15.171.183 IN A 127.0.0.2
+149.15.171.183 IN TXT "Listed by Propolis (standard tier)"
 216.35.171.183 IN A 127.0.0.2
 216.35.171.183 IN TXT "Listed by Propolis (standard tier)"
 220.35.171.183 IN A 127.0.0.2
@@ -953,6 +1139,8 @@ $TTL 300
 28.213.171.183 IN TXT "Listed by Propolis (standard tier)"
 112.238.171.183 IN A 127.0.0.2
 112.238.171.183 IN TXT "Listed by Propolis (standard tier)"
+154.156.223.183 IN A 127.0.0.2
+154.156.223.183 IN TXT "Listed by Propolis (standard tier)"
 82.142.237.183 IN A 127.0.0.2
 82.142.237.183 IN TXT "Listed by Propolis (standard tier)"
 19.33.51.184 IN A 127.0.0.2
@@ -961,6 +1149,8 @@ $TTL 300
 24.148.25.185 IN TXT "Listed by Propolis (standard tier)"
 187.193.45.185 IN A 127.0.0.2
 187.193.45.185 IN TXT "Listed by Propolis (standard tier)"
+187.48.107.185 IN A 127.0.0.2
+187.48.107.185 IN TXT "Listed by Propolis (standard tier)"
 8.133.118.185 IN A 127.0.0.2
 8.133.118.185 IN TXT "Listed by Propolis (standard tier)"
 189.134.118.185 IN A 127.0.0.2
@@ -985,6 +1175,8 @@ $TTL 300
 178.4.203.185 IN TXT "Listed by Propolis (standard tier)"
 169.17.213.185 IN A 127.0.0.2
 169.17.213.185 IN TXT "Listed by Propolis (standard tier)"
+198.17.213.185 IN A 127.0.0.2
+198.17.213.185 IN TXT "Listed by Propolis (standard tier)"
 223.17.213.185 IN A 127.0.0.2
 223.17.213.185 IN TXT "Listed by Propolis (standard tier)"
 212.19.213.185 IN A 127.0.0.2
@@ -993,6 +1185,8 @@ $TTL 300
 61.41.219.185 IN TXT "Listed by Propolis (standard tier)"
 119.41.219.185 IN A 127.0.0.2
 119.41.219.185 IN TXT "Listed by Propolis (standard tier)"
+122.41.219.185 IN A 127.0.0.2
+122.41.219.185 IN TXT "Listed by Propolis (standard tier)"
 192.41.219.185 IN A 127.0.0.2
 192.41.219.185 IN TXT "Listed by Propolis (standard tier)"
 195.252.227.185 IN A 127.0.0.2
@@ -1005,6 +1199,8 @@ $TTL 300
 130.137.247.185 IN TXT "Listed by Propolis (standard tier)"
 180.158.96.186 IN A 127.0.0.2
 180.158.96.186 IN TXT "Listed by Propolis (standard tier)"
+6.178.238.186 IN A 127.0.0.2
+6.178.238.186 IN TXT "Listed by Propolis (standard tier)"
 226.210.238.186 IN A 127.0.0.2
 226.210.238.186 IN TXT "Listed by Propolis (standard tier)"
 194.242.238.186 IN A 127.0.0.2
@@ -1031,6 +1227,8 @@ $TTL 300
 252.192.40.188 IN TXT "Listed by Propolis (standard tier)"
 188.225.69.188 IN A 127.0.0.2
 188.225.69.188 IN TXT "Listed by Propolis (standard tier)"
+237.167.116.188 IN A 127.0.0.2
+237.167.116.188 IN TXT "Listed by Propolis (standard tier)"
 58.73.128.188 IN A 127.0.0.2
 58.73.128.188 IN TXT "Listed by Propolis (standard tier)"
 19.0.56.189 IN A 127.0.0.2
@@ -1043,6 +1241,8 @@ $TTL 300
 75.165.127.189 IN TXT "Listed by Propolis (standard tier)"
 162.114.244.189 IN A 127.0.0.2
 162.114.244.189 IN TXT "Listed by Propolis (standard tier)"
+154.53.12.190 IN A 127.0.0.2
+154.53.12.190 IN TXT "Listed by Propolis (standard tier)"
 221.106.67.190 IN A 127.0.0.2
 221.106.67.190 IN TXT "Listed by Propolis (standard tier)"
 195.14.195.190 IN A 127.0.0.2
@@ -1053,6 +1253,8 @@ $TTL 300
 120.33.3.192 IN TXT "Listed by Propolis (standard tier)"
 78.159.34.192 IN A 127.0.0.2
 78.159.34.192 IN TXT "Listed by Propolis (standard tier)"
+83.162.162.192 IN A 127.0.0.2
+83.162.162.192 IN TXT "Listed by Propolis (standard tier)"
 253.23.3.193 IN A 127.0.0.2
 253.23.3.193 IN TXT "Listed by Propolis (standard tier)"
 86.255.46.193 IN A 127.0.0.2
@@ -1071,8 +1273,10 @@ $TTL 300
 102.76.184.195 IN TXT "Listed by Propolis (standard tier)"
 147.229.1.196 IN A 127.0.0.2
 147.229.1.196 IN TXT "Listed by Propolis (standard tier)"
-18.180.190.196 IN A 127.0.0.2
-18.180.190.196 IN TXT "Listed by Propolis (standard tier)"
+64.51.189.196 IN A 127.0.0.2
+64.51.189.196 IN TXT "Listed by Propolis (standard tier)"
+168.220.190.196 IN A 127.0.0.2
+168.220.190.196 IN TXT "Listed by Propolis (standard tier)"
 126.81.216.196 IN A 127.0.0.2
 126.81.216.196 IN TXT "Listed by Propolis (standard tier)"
 45.72.219.196 IN A 127.0.0.2
@@ -1083,6 +1287,10 @@ $TTL 300
 93.69.251.196 IN TXT "Listed by Propolis (standard tier)"
 218.246.49.197 IN A 127.0.0.2
 218.246.49.197 IN TXT "Listed by Propolis (standard tier)"
+52.224.199.197 IN A 127.0.0.2
+52.224.199.197 IN TXT "Listed by Propolis (standard tier)"
+246.228.219.197 IN A 127.0.0.2
+246.228.219.197 IN TXT "Listed by Propolis (standard tier)"
 52.14.243.197 IN A 127.0.0.2
 52.14.243.197 IN TXT "Listed by Propolis (standard tier)"
 226.178.248.197 IN A 127.0.0.2
@@ -1165,6 +1373,8 @@ $TTL 300
 211.108.231.207 IN TXT "Listed by Propolis (standard tier)"
 143.38.109.208 IN A 127.0.0.2
 143.38.109.208 IN TXT "Listed by Propolis (standard tier)"
+217.231.38.209 IN A 127.0.0.2
+217.231.38.209 IN TXT "Listed by Propolis (standard tier)"
 148.191.99.209 IN A 127.0.0.2
 148.191.99.209 IN TXT "Listed by Propolis (standard tier)"
 184.24.126.209 IN A 127.0.0.2
@@ -1175,6 +1385,8 @@ $TTL 300
 119.235.200.209 IN TXT "Listed by Propolis (standard tier)"
 152.235.200.209 IN A 127.0.0.2
 152.235.200.209 IN TXT "Listed by Propolis (standard tier)"
+186.129.0.210 IN A 127.0.0.2
+186.129.0.210 IN TXT "Listed by Propolis (standard tier)"
 154.66.1.210 IN A 127.0.0.2
 154.66.1.210 IN TXT "Listed by Propolis (standard tier)"
 253.159.100.210 IN A 127.0.0.2
@@ -1203,8 +1415,12 @@ $TTL 300
 16.129.101.213 IN TXT "Listed by Propolis (standard tier)"
 51.80.154.213 IN A 127.0.0.2
 51.80.154.213 IN TXT "Listed by Propolis (standard tier)"
+246.64.230.213 IN A 127.0.0.2
+246.64.230.213 IN TXT "Listed by Propolis (standard tier)"
 241.246.252.213 IN A 127.0.0.2
 241.246.252.213 IN TXT "Listed by Propolis (standard tier)"
+68.206.218.216 IN A 127.0.0.2
+68.206.218.216 IN TXT "Listed by Propolis (standard tier)"
 102.80.146.217 IN A 127.0.0.2
 102.80.146.217 IN TXT "Listed by Propolis (standard tier)"
 92.62.165.217 IN A 127.0.0.2
@@ -1213,12 +1429,18 @@ $TTL 300
 130.68.168.217 IN TXT "Listed by Propolis (standard tier)"
 253.90.208.217 IN A 127.0.0.2
 253.90.208.217 IN TXT "Listed by Propolis (standard tier)"
+36.135.209.217 IN A 127.0.0.2
+36.135.209.217 IN TXT "Listed by Propolis (standard tier)"
+3.143.209.217 IN A 127.0.0.2
+3.143.209.217 IN TXT "Listed by Propolis (standard tier)"
 41.69.210.217 IN A 127.0.0.2
 41.69.210.217 IN TXT "Listed by Propolis (standard tier)"
 172.69.210.217 IN A 127.0.0.2
 172.69.210.217 IN TXT "Listed by Propolis (standard tier)"
 231.63.211.217 IN A 127.0.0.2
 231.63.211.217 IN TXT "Listed by Propolis (standard tier)"
+223.120.211.217 IN A 127.0.0.2
+223.120.211.217 IN TXT "Listed by Propolis (standard tier)"
 86.218.212.217 IN A 127.0.0.2
 86.218.212.217 IN TXT "Listed by Propolis (standard tier)"
 187.11.215.217 IN A 127.0.0.2
@@ -1235,12 +1457,18 @@ $TTL 300
 159.205.27.218 IN TXT "Listed by Propolis (standard tier)"
 2.18.28.218 IN A 127.0.0.2
 2.18.28.218 IN TXT "Listed by Propolis (standard tier)"
+106.231.29.218 IN A 127.0.0.2
+106.231.29.218 IN TXT "Listed by Propolis (standard tier)"
 102.19.248.218 IN A 127.0.0.2
 102.19.248.218 IN TXT "Listed by Propolis (standard tier)"
+228.6.250.218 IN A 127.0.0.2
+228.6.250.218 IN TXT "Listed by Propolis (standard tier)"
 159.84.112.219 IN A 127.0.0.2
 159.84.112.219 IN TXT "Listed by Propolis (standard tier)"
 82.226.141.219 IN A 127.0.0.2
 82.226.141.219 IN TXT "Listed by Propolis (standard tier)"
+144.167.93.220 IN A 127.0.0.2
+144.167.93.220 IN TXT "Listed by Propolis (standard tier)"
 110.237.126.220 IN A 127.0.0.2
 110.237.126.220 IN TXT "Listed by Propolis (standard tier)"
 10.77.161.220 IN A 127.0.0.2
@@ -1251,12 +1479,16 @@ $TTL 300
 75.7.120.221 IN TXT "Listed by Propolis (standard tier)"
 190.185.182.221 IN A 127.0.0.2
 190.185.182.221 IN TXT "Listed by Propolis (standard tier)"
+34.148.194.221 IN A 127.0.0.2
+34.148.194.221 IN TXT "Listed by Propolis (standard tier)"
 54.248.76.222 IN A 127.0.0.2
 54.248.76.222 IN TXT "Listed by Propolis (standard tier)"
 165.233.90.222 IN A 127.0.0.2
 165.233.90.222 IN TXT "Listed by Propolis (standard tier)"
 94.76.104.222 IN A 127.0.0.2
 94.76.104.222 IN TXT "Listed by Propolis (standard tier)"
+234.14.124.222 IN A 127.0.0.2
+234.14.124.222 IN TXT "Listed by Propolis (standard tier)"
 2.106.126.222 IN A 127.0.0.2
 2.106.126.222 IN TXT "Listed by Propolis (standard tier)"
 234.216.173.222 IN A 127.0.0.2
@@ -1267,3 +1499,5 @@ $TTL 300
 64.248.100.223 IN TXT "Listed by Propolis (standard tier)"
 78.166.197.223 IN A 127.0.0.2
 78.166.197.223 IN TXT "Listed by Propolis (standard tier)"
+221.199.223.223 IN A 127.0.0.2
+221.199.223.223 IN TXT "Listed by Propolis (standard tier)"
