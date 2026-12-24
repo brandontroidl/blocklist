@@ -1,7 +1,6 @@
 create propolis_all-24h_v4 hash:ip family inet hashsize 4096 maxelem 1048576
 create propolis_all-24h_v4-new hash:ip family inet hashsize 4096 maxelem 1048576
 flush propolis_all-24h_v4-new
-add propolis_all-24h_v4-new 1.193.56.150
 add propolis_all-24h_v4-new 2.55.125.200
 add propolis_all-24h_v4-new 2.57.121.25
 add propolis_all-24h_v4-new 2.57.121.112
@@ -61,8 +60,6 @@ add propolis_all-24h_v4-new 41.224.62.206
 add propolis_all-24h_v4-new 41.230.60.199
 add propolis_all-24h_v4-new 43.128.92.189
 add propolis_all-24h_v4-new 43.129.44.66
-add propolis_all-24h_v4-new 43.130.234.201
-add propolis_all-24h_v4-new 43.153.138.208
 add propolis_all-24h_v4-new 43.230.162.54
 add propolis_all-24h_v4-new 43.254.19.51
 add propolis_all-24h_v4-new 45.27.48.37
@@ -158,6 +155,7 @@ add propolis_all-24h_v4-new 81.12.33.126
 add propolis_all-24h_v4-new 81.226.128.205
 add propolis_all-24h_v4-new 81.227.54.254
 add propolis_all-24h_v4-new 81.234.216.54
+add propolis_all-24h_v4-new 81.244.240.64
 add propolis_all-24h_v4-new 82.67.74.96
 add propolis_all-24h_v4-new 82.96.32.42
 add propolis_all-24h_v4-new 82.117.126.160
@@ -201,7 +199,6 @@ add propolis_all-24h_v4-new 94.25.40.30
 add propolis_all-24h_v4-new 94.26.104.43
 add propolis_all-24h_v4-new 94.26.105.16
 add propolis_all-24h_v4-new 94.204.207.233
-add propolis_all-24h_v4-new 94.255.255.26
 add propolis_all-24h_v4-new 95.79.108.51
 add propolis_all-24h_v4-new 95.133.192.37
 add propolis_all-24h_v4-new 95.216.70.165
@@ -257,6 +254,7 @@ add propolis_all-24h_v4-new 107.193.236.219
 add propolis_all-24h_v4-new 108.181.69.13
 add propolis_all-24h_v4-new 108.211.136.147
 add propolis_all-24h_v4-new 109.104.186.237
+add propolis_all-24h_v4-new 109.238.212.91
 add propolis_all-24h_v4-new 110.172.147.190
 add propolis_all-24h_v4-new 111.40.37.79
 add propolis_all-24h_v4-new 111.47.243.251
@@ -401,7 +399,6 @@ add propolis_all-24h_v4-new 144.48.130.218
 add propolis_all-24h_v4-new 144.48.130.219
 add propolis_all-24h_v4-new 144.48.130.237
 add propolis_all-24h_v4-new 144.76.185.173
-add propolis_all-24h_v4-new 144.225.8.175
 add propolis_all-24h_v4-new 146.70.87.165
 add propolis_all-24h_v4-new 146.70.247.110
 add propolis_all-24h_v4-new 149.54.62.134
@@ -443,6 +440,7 @@ add propolis_all-24h_v4-new 155.4.5.46
 add propolis_all-24h_v4-new 157.66.47.113
 add propolis_all-24h_v4-new 157.107.200.189
 add propolis_all-24h_v4-new 157.230.178.140
+add propolis_all-24h_v4-new 158.51.96.38
 add propolis_all-24h_v4-new 158.174.149.59
 add propolis_all-24h_v4-new 160.187.146.231
 add propolis_all-24h_v4-new 161.33.94.182
@@ -500,7 +498,6 @@ add propolis_all-24h_v4-new 182.95.232.186
 add propolis_all-24h_v4-new 182.121.237.194
 add propolis_all-24h_v4-new 182.156.1.170
 add propolis_all-24h_v4-new 182.156.80.11
-add propolis_all-24h_v4-new 182.181.190.83
 add propolis_all-24h_v4-new 182.239.78.249
 add propolis_all-24h_v4-new 183.104.86.65
 add propolis_all-24h_v4-new 183.104.220.195
@@ -533,7 +530,6 @@ add propolis_all-24h_v4-new 185.238.251.91
 add propolis_all-24h_v4-new 185.242.226.59
 add propolis_all-24h_v4-new 186.195.16.41
 add propolis_all-24h_v4-new 187.8.120.90
-add propolis_all-24h_v4-new 187.14.82.83
 add propolis_all-24h_v4-new 187.50.194.182
 add propolis_all-24h_v4-new 188.40.180.108
 add propolis_all-24h_v4-new 188.40.192.252
@@ -542,7 +538,6 @@ add propolis_all-24h_v4-new 188.116.167.237
 add propolis_all-24h_v4-new 189.56.0.19
 add propolis_all-24h_v4-new 189.101.75.145
 add propolis_all-24h_v4-new 189.114.136.231
-add propolis_all-24h_v4-new 189.127.165.75
 add propolis_all-24h_v4-new 189.178.87.65
 add propolis_all-24h_v4-new 190.12.53.154
 add propolis_all-24h_v4-new 190.67.106.221
@@ -592,7 +587,6 @@ add propolis_all-24h_v4-new 203.101.186.239
 add propolis_all-24h_v4-new 203.101.186.240
 add propolis_all-24h_v4-new 203.134.192.146
 add propolis_all-24h_v4-new 203.164.195.103
-add propolis_all-24h_v4-new 203.198.173.137
 add propolis_all-24h_v4-new 204.168.196.33
 add propolis_all-24h_v4-new 205.164.142.223
 add propolis_all-24h_v4-new 206.42.9.131
