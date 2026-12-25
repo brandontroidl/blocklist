@@ -1,7 +1,7 @@
 ; Propolis RPZ - standard tier
-; Generated: 2026-12-25T07:00:00Z
+; Generated: 2026-12-25T08:00:00Z
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. 2026122507 3600 600 86400 300
+@ IN SOA localhost. hostmaster.localhost. 2026122508 3600 600 86400 300
 @ IN NS localhost.
 32.150.56.193.1.rpz-ip CNAME .
 32.50.99.54.2.rpz-ip CNAME .
@@ -43,6 +43,7 @@ $TTL 300
 32.210.243.120.31.rpz-ip CNAME .
 32.102.27.131.31.rpz-ip CNAME .
 32.38.31.131.31.rpz-ip CNAME .
+32.110.124.133.31.rpz-ip CNAME .
 32.182.2.173.31.rpz-ip CNAME .
 32.170.8.173.31.rpz-ip CNAME .
 32.66.31.173.31.rpz-ip CNAME .
@@ -137,7 +138,6 @@ $TTL 300
 32.153.39.154.57.rpz-ip CNAME .
 32.77.61.177.58.rpz-ip CNAME .
 32.34.18.247.58.rpz-ip CNAME .
-32.70.2.8.59.rpz-ip CNAME .
 32.213.68.22.59.rpz-ip CNAME .
 32.146.3.23.59.rpz-ip CNAME .
 32.121.27.51.59.rpz-ip CNAME .
@@ -408,7 +408,6 @@ $TTL 300
 32.142.73.28.112.rpz-ip CNAME .
 32.241.153.28.112.rpz-ip CNAME .
 32.229.93.31.112.rpz-ip CNAME .
-32.178.146.86.112.rpz-ip CNAME .
 32.125.26.161.112.rpz-ip CNAME .
 32.117.27.161.112.rpz-ip CNAME .
 32.118.241.186.112.rpz-ip CNAME .
@@ -545,7 +544,6 @@ $TTL 300
 32.184.5.238.162.rpz-ip CNAME .
 32.151.26.5.163.rpz-ip CNAME .
 32.133.177.53.163.rpz-ip CNAME .
-32.1.45.41.164.rpz-ip CNAME .
 32.143.48.22.165.rpz-ip CNAME .
 32.164.242.73.165.rpz-ip CNAME .
 32.9.219.84.165.rpz-ip CNAME .
@@ -637,7 +635,6 @@ $TTL 300
 32.152.220.104.183.rpz-ip CNAME .
 32.195.220.104.183.rpz-ip CNAME .
 32.175.153.109.183.rpz-ip CNAME .
-32.149.15.171.183.rpz-ip CNAME .
 32.9.61.171.183.rpz-ip CNAME .
 32.29.154.171.183.rpz-ip CNAME .
 32.167.155.171.183.rpz-ip CNAME .
@@ -796,6 +793,7 @@ $TTL 300
 32.167.108.215.217.rpz-ip CNAME .
 32.254.156.4.218.rpz-ip CNAME .
 32.141.217.17.218.rpz-ip CNAME .
+32.238.246.21.218.rpz-ip CNAME .
 32.159.205.27.218.rpz-ip CNAME .
 32.106.231.29.218.rpz-ip CNAME .
 32.238.73.58.218.rpz-ip CNAME .
