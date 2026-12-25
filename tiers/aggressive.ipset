@@ -1,7 +1,6 @@
 create propolis_aggressive_v4 hash:ip family inet hashsize 4096 maxelem 1048576
 create propolis_aggressive_v4-new hash:ip family inet hashsize 4096 maxelem 1048576
 flush propolis_aggressive_v4-new
-add propolis_aggressive_v4-new 31.76.12.86
 add propolis_aggressive_v4-new 31.140.198.112
 add propolis_aggressive_v4-new 35.195.64.58
 add propolis_aggressive_v4-new 35.206.141.203
