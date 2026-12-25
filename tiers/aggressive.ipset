@@ -2,6 +2,7 @@ create propolis_aggressive_v4 hash:ip family inet hashsize 4096 maxelem 1048576
 create propolis_aggressive_v4-new hash:ip family inet hashsize 4096 maxelem 1048576
 flush propolis_aggressive_v4-new
 add propolis_aggressive_v4-new 31.76.12.86
+add propolis_aggressive_v4-new 31.140.198.112
 add propolis_aggressive_v4-new 35.195.64.58
 add propolis_aggressive_v4-new 35.206.141.203
 add propolis_aggressive_v4-new 37.76.152.47
@@ -28,6 +29,7 @@ add propolis_aggressive_v4-new 87.251.64.141
 add propolis_aggressive_v4-new 91.92.40.12
 add propolis_aggressive_v4-new 91.92.47.16
 add propolis_aggressive_v4-new 94.26.104.43
+add propolis_aggressive_v4-new 95.104.171.11
 add propolis_aggressive_v4-new 103.26.82.17
 add propolis_aggressive_v4-new 103.26.82.156
 add propolis_aggressive_v4-new 103.26.82.196
@@ -39,6 +41,7 @@ add propolis_aggressive_v4-new 110.38.8.16
 add propolis_aggressive_v4-new 112.74.242.167
 add propolis_aggressive_v4-new 115.58.157.212
 add propolis_aggressive_v4-new 118.193.68.144
+add propolis_aggressive_v4-new 118.194.228.167
 add propolis_aggressive_v4-new 120.48.109.10
 add propolis_aggressive_v4-new 123.129.109.249
 add propolis_aggressive_v4-new 123.129.219.195
@@ -171,8 +174,6 @@ add propolis_aggressive_v4-new 182.44.26.9
 add propolis_aggressive_v4-new 182.61.43.58
 add propolis_aggressive_v4-new 182.121.237.194
 add propolis_aggressive_v4-new 183.82.111.224
-add propolis_aggressive_v4-new 184.105.247.254
-add propolis_aggressive_v4-new 185.109.15.201
 add propolis_aggressive_v4-new 185.132.55.157
 add propolis_aggressive_v4-new 186.195.16.41
 add propolis_aggressive_v4-new 193.32.162.84
@@ -208,6 +209,7 @@ add propolis_aggressive_v4-new 205.210.31.105
 add propolis_aggressive_v4-new 209.99.144.14
 add propolis_aggressive_v4-new 218.78.21.134
 add propolis_aggressive_v4-new 219.154.172.48
+add propolis_aggressive_v4-new 222.99.31.54
 swap propolis_aggressive_v4-new propolis_aggressive_v4
 destroy propolis_aggressive_v4-new
 create propolis_aggressive_v6 hash:ip family inet6 hashsize 4096 maxelem 1048576
