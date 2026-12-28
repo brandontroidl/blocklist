@@ -1,11 +1,12 @@
 ; Propolis RPZ - all-24h tier
-; Generated: 2026-12-28T20:00:00Z
+; Generated: 2026-12-28T21:00:00Z
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. 2026122820 3600 600 86400 300
+@ IN SOA localhost. hostmaster.localhost. 2026122821 3600 600 86400 300
 @ IN NS localhost.
 32.103.116.56.2.rpz-ip CNAME .
 32.25.121.57.2.rpz-ip CNAME .
 32.112.121.57.2.rpz-ip CNAME .
+32.165.122.57.2.rpz-ip CNAME .
 32.94.40.224.4.rpz-ip CNAME .
 32.203.76.2.5.rpz-ip CNAME .
 32.90.108.188.5.rpz-ip CNAME .
@@ -88,7 +89,6 @@ $TTL 300
 32.11.40.217.50.rpz-ip CNAME .
 32.167.151.68.51.rpz-ip CNAME .
 32.112.83.75.51.rpz-ip CNAME .
-32.12.4.159.51.rpz-ip CNAME .
 32.197.246.36.54.rpz-ip CNAME .
 32.72.163.128.57.rpz-ip CNAME .
 32.146.154.57.58.rpz-ip CNAME .
@@ -252,7 +252,6 @@ $TTL 300
 32.176.37.194.104.rpz-ip CNAME .
 32.38.0.233.104.rpz-ip CNAME .
 32.205.151.237.104.rpz-ip CNAME .
-32.126.72.244.104.rpz-ip CNAME .
 32.113.79.244.104.rpz-ip CNAME .
 32.227.200.0.107.rpz-ip CNAME .
 32.208.94.167.107.rpz-ip CNAME .
@@ -359,7 +358,6 @@ $TTL 300
 32.176.45.135.139.rpz-ip CNAME .
 32.197.45.135.139.rpz-ip CNAME .
 32.204.45.135.139.rpz-ip CNAME .
-32.40.46.135.139.rpz-ip CNAME .
 32.57.46.135.139.rpz-ip CNAME .
 32.98.46.135.139.rpz-ip CNAME .
 32.99.46.135.139.rpz-ip CNAME .
@@ -414,7 +412,6 @@ $TTL 300
 32.99.67.117.153.rpz-ip CNAME .
 32.104.67.117.153.rpz-ip CNAME .
 32.165.67.117.153.rpz-ip CNAME .
-32.189.67.117.153.rpz-ip CNAME .
 32.221.67.117.153.rpz-ip CNAME .
 32.222.67.117.153.rpz-ip CNAME .
 32.223.67.117.153.rpz-ip CNAME .
@@ -522,9 +519,9 @@ $TTL 300
 32.90.120.8.187.rpz-ip CNAME .
 32.170.232.9.187.rpz-ip CNAME .
 32.83.82.14.187.rpz-ip CNAME .
-32.12.183.73.187.rpz-ip CNAME .
 32.178.68.93.187.rpz-ip CNAME .
 32.122.160.102.187.rpz-ip CNAME .
+32.155.31.170.187.rpz-ip CNAME .
 32.82.10.188.187.rpz-ip CNAME .
 32.50.57.218.187.rpz-ip CNAME .
 32.94.142.232.187.rpz-ip CNAME .
@@ -559,6 +556,7 @@ $TTL 300
 32.177.159.165.199.rpz-ip CNAME .
 32.195.163.107.200.rpz-ip CNAME .
 32.250.46.138.200.rpz-ip CNAME .
+32.250.86.153.200.rpz-ip CNAME .
 32.122.25.223.200.rpz-ip CNAME .
 32.10.234.28.201.rpz-ip CNAME .
 32.40.154.180.201.rpz-ip CNAME .
