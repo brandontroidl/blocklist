@@ -3,6 +3,8 @@
 $TTL 300
 @ IN SOA localhost. hostmaster.localhost. 2026122906 3600 600 86400 300
 @ IN NS localhost.
+150.122.57.2 IN A 127.0.0.2
+150.122.57.2 IN TXT "Listed by Propolis (aggressive tier)"
 164.122.57.2 IN A 127.0.0.2
 164.122.57.2 IN TXT "Listed by Propolis (aggressive tier)"
 165.122.57.2 IN A 127.0.0.2
@@ -13,8 +15,6 @@ $TTL 300
 197.146.21.14 IN TXT "Listed by Propolis (aggressive tier)"
 192.48.33.14 IN A 127.0.0.2
 192.48.33.14 IN TXT "Listed by Propolis (aggressive tier)"
-242.200.47.14 IN A 127.0.0.2
-242.200.47.14 IN TXT "Listed by Propolis (aggressive tier)"
 203.141.206.35 IN A 127.0.0.2
 203.141.206.35 IN TXT "Listed by Propolis (aggressive tier)"
 217.206.210.35 IN A 127.0.0.2
