@@ -1,6 +1,7 @@
 create propolis_aggressive_v4 hash:ip family inet hashsize 4096 maxelem 1048576
 create propolis_aggressive_v4-new hash:ip family inet hashsize 4096 maxelem 1048576
 flush propolis_aggressive_v4-new
+add propolis_aggressive_v4-new 14.21.135.21
 add propolis_aggressive_v4-new 14.21.146.197
 add propolis_aggressive_v4-new 42.239.232.252
 add propolis_aggressive_v4-new 43.251.92.17
@@ -9,9 +10,11 @@ add propolis_aggressive_v4-new 45.77.216.36
 add propolis_aggressive_v4-new 45.79.115.134
 add propolis_aggressive_v4-new 45.79.181.223
 add propolis_aggressive_v4-new 45.138.12.45
+add propolis_aggressive_v4-new 45.138.12.74
 add propolis_aggressive_v4-new 45.148.10.171
 add propolis_aggressive_v4-new 46.236.108.86
 add propolis_aggressive_v4-new 47.156.188.103
+add propolis_aggressive_v4-new 58.182.189.102
 add propolis_aggressive_v4-new 61.53.117.8
 add propolis_aggressive_v4-new 61.53.141.163
 add propolis_aggressive_v4-new 64.89.161.67
@@ -33,6 +36,7 @@ add propolis_aggressive_v4-new 92.118.39.49
 add propolis_aggressive_v4-new 92.118.39.63
 add propolis_aggressive_v4-new 93.211.33.58
 add propolis_aggressive_v4-new 93.211.39.12
+add propolis_aggressive_v4-new 93.211.40.6
 add propolis_aggressive_v4-new 93.249.104.93
 add propolis_aggressive_v4-new 93.249.107.185
 add propolis_aggressive_v4-new 93.249.109.237
@@ -135,6 +139,7 @@ add propolis_aggressive_v4-new 169.211.128.234
 add propolis_aggressive_v4-new 172.235.41.110
 add propolis_aggressive_v4-new 172.236.228.193
 add propolis_aggressive_v4-new 173.188.14.11
+add propolis_aggressive_v4-new 175.107.233.203
 add propolis_aggressive_v4-new 178.47.87.82
 add propolis_aggressive_v4-new 180.147.86.156
 add propolis_aggressive_v4-new 182.112.1.85
@@ -153,6 +158,7 @@ add propolis_aggressive_v4-new 192.42.116.100
 add propolis_aggressive_v4-new 192.42.116.101
 add propolis_aggressive_v4-new 192.42.116.144
 add propolis_aggressive_v4-new 193.47.62.149
+add propolis_aggressive_v4-new 194.67.106.153
 add propolis_aggressive_v4-new 195.178.110.204
 add propolis_aggressive_v4-new 195.182.16.183
 add propolis_aggressive_v4-new 199.165.159.41
