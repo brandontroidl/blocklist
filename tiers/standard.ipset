@@ -1,6 +1,7 @@
 create propolis_standard_v4 hash:ip family inet hashsize 4096 maxelem 1048576
 create propolis_standard_v4-new hash:ip family inet hashsize 4096 maxelem 1048576
 flush propolis_standard_v4-new
+add propolis_standard_v4-new 1.235.192.131
 add propolis_standard_v4-new 2.56.116.103
 add propolis_standard_v4-new 2.57.121.25
 add propolis_standard_v4-new 2.57.121.112
@@ -61,6 +62,7 @@ add propolis_standard_v4-new 35.223.20.126
 add propolis_standard_v4-new 36.41.173.197
 add propolis_standard_v4-new 36.50.176.247
 add propolis_standard_v4-new 36.134.203.156
+add propolis_standard_v4-new 36.135.94.148
 add propolis_standard_v4-new 36.140.173.223
 add propolis_standard_v4-new 36.153.164.122
 add propolis_standard_v4-new 36.232.134.88
@@ -73,7 +75,6 @@ add propolis_standard_v4-new 38.19.145.144
 add propolis_standard_v4-new 38.47.189.61
 add propolis_standard_v4-new 38.141.252.55
 add propolis_standard_v4-new 39.109.114.248
-add propolis_standard_v4-new 40.64.25.116
 add propolis_standard_v4-new 40.112.183.29
 add propolis_standard_v4-new 41.24.76.51
 add propolis_standard_v4-new 41.33.45.100
@@ -214,11 +215,13 @@ add propolis_standard_v4-new 77.239.124.227
 add propolis_standard_v4-new 77.239.124.233
 add propolis_standard_v4-new 78.85.31.22
 add propolis_standard_v4-new 78.128.114.178
+add propolis_standard_v4-new 78.136.223.227
 add propolis_standard_v4-new 78.137.37.34
 add propolis_standard_v4-new 78.153.131.236
 add propolis_standard_v4-new 79.33.212.224
 add propolis_standard_v4-new 79.105.143.162
 add propolis_standard_v4-new 79.138.90.195
+add propolis_standard_v4-new 80.66.83.43
 add propolis_standard_v4-new 80.66.85.222
 add propolis_standard_v4-new 80.80.223.187
 add propolis_standard_v4-new 80.91.223.107
@@ -448,7 +451,6 @@ add propolis_standard_v4-new 123.252.173.67
 add propolis_standard_v4-new 124.88.174.143
 add propolis_standard_v4-new 125.20.207.154
 add propolis_standard_v4-new 125.20.230.46
-add propolis_standard_v4-new 125.94.173.176
 add propolis_standard_v4-new 125.130.249.158
 add propolis_standard_v4-new 125.227.194.27
 add propolis_standard_v4-new 125.229.65.137
@@ -720,9 +722,11 @@ add propolis_standard_v4-new 213.67.65.25
 add propolis_standard_v4-new 213.127.251.150
 add propolis_standard_v4-new 213.252.246.241
 add propolis_standard_v4-new 217.80.41.249
+add propolis_standard_v4-new 217.80.44.151
 add propolis_standard_v4-new 217.208.93.232
 add propolis_standard_v4-new 217.210.69.41
 add propolis_standard_v4-new 217.211.15.160
+add propolis_standard_v4-new 217.211.63.231
 add propolis_standard_v4-new 217.211.184.52
 add propolis_standard_v4-new 217.211.208.213
 add propolis_standard_v4-new 217.212.218.86
@@ -733,7 +737,6 @@ add propolis_standard_v4-new 218.155.106.83
 add propolis_standard_v4-new 218.188.194.70
 add propolis_standard_v4-new 218.203.179.228
 add propolis_standard_v4-new 218.248.19.102
-add propolis_standard_v4-new 219.76.133.139
 add propolis_standard_v4-new 219.141.226.82
 add propolis_standard_v4-new 219.248.4.146
 add propolis_standard_v4-new 220.70.173.23
